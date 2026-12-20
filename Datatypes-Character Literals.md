@@ -3,12 +3,16 @@
 ## 🎯 Aim
 To write a Python program that prints the characters `'T'` and `'a'` using character literals.
 
-## 🧠 Algorithm
-1. Print the character `'T'`.
-2. Print the character `'a'`.
+```python
+print('T')
+print('a')
+```
 
-## 🧾 Program
+Output:
 
-## Output
-
+```
+T
+a
+```
 ## Result
+Successfully wrote a Python program that prints the characters `'T'` and `'a'` using character literals.
